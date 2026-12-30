@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06372c">
+  <meta name="description" content="TVS Jewellers செய்யாறு ஷோரூம் திறப்பு விழா — ஜனவரி 11, 2027.">
+  <title>TVS Jewellers செய்யாறு — திறப்பு விழா</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta+Malar:wght@400;600;700&family=Noto+Serif+Tamil:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --emerald: #06372c;
+      --emerald-dark: #032119;
+      --emerald-light: #0c4b3d;
+      --gold: #d4af5a;
+      --gold-light: #f3e3b5;
+      --cream: #f7f1e1;
+      --muted: #c8d7cf;
+      --line: rgba(212, 175, 90, .28);
+      color-scheme: dark;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--emerald);
+      color: var(--cream);
+      font: 400 1.05rem/1.65 "Mukta Malar", sans-serif;
+    }
+    h1, h2, h3, .serif {
+      font-family: "Noto Serif Tamil", serif;
+      line-height: 1.35;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 3px; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--gold-light);
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+    .section-title {
+      margin: 0 0 14px;
+      color: var(--gold);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+    }
+    .section-copy { margin: 0 auto; max-width: 680px; color: var(--muted); }
+
+    .topbar {
+      position: absolute;
+      inset: 0 0 auto;
+      z-index: 5;
+      padding-top: env(safe-area-inset-top, 0);
+    }
+    .topbar .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      border-bottom: 1px solid rgba(243, 227, 181, .16);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      font-family: "Noto Serif Tamil", serif;
+      font-weight: 800;
+      color: var(--gold-light);
+    }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      color: var(--gold);
+      font-size: 1.25rem;
+    }
+    .nav { display: flex; gap: 26px; }
+    .nav a {
+      text-decoration: none;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 760px;
+      display: grid;
+      align-items: center;
+      overflow: hidden;
+      padding: 120px 0 70px;
+      background:
+        radial-gradient(circle at 80% 35%, rgba(212,175,90,.17), transparent 28%),
+        linear-gradient(135deg, var(--emerald-dark), var(--emerald) 55%, var(--emerald-light));
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      right: -100px;
+      top: 120px;
+      border: 1px solid rgba(212,175,90,.16);
+      border-radius: 50%;
+      box-shadow: 0 0 0 38px rgba(212,175,90,.035), 0 0 0 76px rgba(212,175,90,.025);
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 70px;
+      align-items: center;
+    }
+    .hero h1 {
+      margin: 0;
+      color: var(--gold);
+      font-size: clamp(3.2rem, 7vw, 6.8rem);
+      letter-spacing: -.035em;
+    }
+    .hero-sub {
+      margin: 8px 0 26px;
+      color: var(--gold-light);
+      font: 800 clamp(1.5rem, 3vw, 2.7rem)/1.35 "Noto Serif Tamil", serif;
+    }
+    .hero-lead {
+      max-width: 620px;
+      margin: 0 0 30px;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 11px 22px;
+      border: 1px solid var(--gold);
+      border-radius: 6px;
+      background: var(--gold);
+      color: var(--emerald-dark);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .btn.secondary { background: transparent; color: var(--gold-light); }
+
+    .invite-card {
+      position: relative;
+      padding: 36px 34px;
+      border: 1px solid var(--line);
+      border-radius: 120px 120px 12px 12px;
+      background: rgba(3,33,25,.72);
+      box-shadow: 0 24px 70px rgba(0,0,0,.28);
+      text-align: center;
+      backdrop-filter: blur(8px);
+    }
+    .invite-card::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid rgba(212,175,90,.22);
+      border-radius: 108px 108px 8px 8px;
+      pointer-events: none;
+    }
+    .invite-card .date {
+      position: relative;
+      margin: 0;
+      color: var(--gold);
+      font: 800 clamp(3.5rem, 8vw, 6.5rem)/1 "Noto Serif Tamil", serif;
+    }
+    .invite-card .month {
+      position: relative;
+      margin: 4px 0 18px;
+      color: var(--gold-light);
+      font: 800 1.45rem "Noto Serif Tamil", serif;
+    }
+    .invite-card .details {
+      position: relative;
+      margin: 0;
+      color: var(--muted);
+    }
+    .countdown {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 24px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+    .countdown div { min-width: 0; }
+    .countdown b {
+      display: block;
+      color: var(--gold-light);
+      font: 800 1.7rem "Noto Serif Tamil", serif;
+    }
+    .countdown span { color: var(--muted); font-size: .85rem; }
+
+    .section { padding: 92px 0; text-align: center; }
+    .collections { background: var(--emerald-dark); }
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 42px;
+    }
+    .collection {
+      padding: 34px 26px;
+      border: 1px solid var(--line);
+      background: rgba(6,55,44,.55);
+      text-align: left;
+    }
+    .collection-number {
+      display: block;
+      color: var(--gold);
+      font: 800 1.2rem "Noto Serif Tamil", serif;
+    }
+    .collection h3 {
+      margin: 10px 0 8px;
+      color: var(--gold-light);
+      font-size: 1.55rem;
+    }
+    .collection p { margin: 0; color: var(--muted); }
+
+    .details-section {
+      background:
+        radial-gradient(circle at 20% 50%, rgba(212,175,90,.10), transparent 25%),
+        var(--emerald);
+    }
+    .details-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 42px;
+      text-align: left;
+    }
+    .detail-card {
+      padding: 34px;
+      border: 1px solid var(--line);
+      background: rgba(3,33,25,.4);
+    }
+    .detail-card h3 {
+      margin: 0 0 14px;
+      color: var(--gold);
+      font-size: 1.65rem;
+    }
+    .detail-card p { margin: 0 0 18px; color: var(--muted); }
+    .detail-card a { color: var(--gold-light); font-weight: 700; }
+
+    .footer {
+      padding: 28px 0 96px;
+      border-top: 1px solid var(--line);
+      background: var(--emerald-dark);
+      color: var(--muted);
+      text-align: center;
+    }
+    .mobile-bar {
+      position: fixed;
+      inset: auto 0 0;
+      z-index: 20;
+      display: none;
+      gap: 10px;
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0));
+      background: var(--emerald-dark);
+      box-shadow: 0 -8px 24px rgba(0,0,0,.24);
+    }
+    .mobile-bar a { flex: 1; text-align: center; }
+
+    @media (max-width: 820px) {
+      .wrap { width: min(100% - 28px, 620px); }
+      .nav { display: none; }
+      .hero { min-height: auto; padding: 112px 0 58px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 42px; }
+      .hero h1 { font-size: clamp(3rem, 15vw, 5.2rem); }
+      .hero-sub { font-size: clamp(1.35rem, 6vw, 2rem); }
+      .invite-card { max-width: 460px; width: 100%; margin-inline: auto; }
+      .collection-grid, .details-grid { grid-template-columns: 1fr; }
+      .section { padding: 72px 0; }
+      .mobile-bar { display: flex; }
+      .footer { padding-bottom: 104px; }
+    }
+    @media (max-width: 420px) {
+      .brand span:last-child { display: none; }
+      .hero h1 { font-size: 3.15rem; }
+      .actions .btn { width: 100%; }
+      .invite-card { padding-inline: 22px; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .invite-card { animation: rise .7s ease-out both; }
+      .hero-copy { animation: rise .65s ease-out both; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(18px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="TVS Jewellers முகப்பு">
+        <span class="brand-mark">TVS</span>
+        <span>TVS Jewellers செய்யாறு</span>
+      </a>
+      <nav class="nav" aria-label="முக்கிய இணைப்புகள்">
+        <a href="#collections">தொகுப்புகள்</a>
+        <a href="#details">விழா விவரங்கள்</a>
+        <a href="#location">முகவரி</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">3 தலைமுறை கைராசி ஸ்தாபனம்</p>
+          <h1>TVS<br>ஜுவல்லர்ஸ்</h1>
+          <p class="hero-sub">செய்யாறு ஷோரூம் திறப்பு விழா</p>
+          <p class="hero-lead">நகைகளின் அழகையும், நம்பிக்கையின் பாரம்பரியத்தையும் புதிய செய்யாறு ஷோரூமில் கண்டுகளிக்க குடும்பத்துடன் வருகை தந்து சிறப்பிக்க அன்புடன் அழைக்கிறோம்.</p>
+          <div class="actions">
+            <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/place/T+V+S+Jewellers/@12.659034,79.5408037,17z/data=!4m6!3m5!1s0x3a52d76daacd266f:0x31bc9b457b91e259!8m2!3d12.659034!4d79.5408037">வரைபடத்தில் பார்க்க</a>
+            <a class="btn secondary" href="tel:+914182222384">அழைக்கவும்</a>
+          </div>
+        </div>
+
+        <article class="invite-card" aria-label="திறப்பு விழா தேதி">
+          <p class="eyebrow">திறப்பு விழா</p>
+          <p class="date">11</p>
+          <p class="month">ஜனவரி 2027</p>
+          <p class="details">திங்கட்கிழமை<br>காலை 6:30 மணி</p>
+          <div class="countdown" id="countdown" aria-live="off"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section collections" id="collections">
+      <div class="wrap">
+        <p class="eyebrow">எங்கள் சிறப்புத் தொகுப்புகள்</p>
+        <h2 class="section-title">ஒவ்வொரு தருணத்திற்கும் ஒரு அழகு</h2>
+        <p class="section-copy">திருமணம் முதல் தினசரி அணிகலன் வரை — பாரம்பரிய நம்பிக்கையும் நவீன வடிவமைப்பும் கொண்ட நகைத் தொகுப்புகள்.</p>
+        <div class="collection-grid">
+          <article class="collection">
+            <span class="collection-number">01</span>
+            <h3>தங்க நகைகள்</h3>
+            <p>திருமணம், விசேஷங்கள் மற்றும் தினசரி அணியக்கூடிய வடிவமைப்புகள்.</p>
+          </article>
+          <article class="collection">
+            <span class="collection-number">02</span>
+            <h3>வைர நகைகள்</h3>
+            <p>சிறப்புத் தருணங்களுக்கான மெருகூட்டப்பட்ட நவீன வடிவமைப்புகள்.</p>
+          </article>
+          <article class="collection">
+            <span class="collection-number">03</span>
+            <h3>வெள்ளிப் பொருட்கள்</h3>
+            <p>பூஜை, பரிசு மற்றும் அணிகலன்களுக்கான தேர்ந்தெடுக்கப்பட்ட பொருட்கள்.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section details-section" id="details">
+      <div class="wrap">
+        <p class="eyebrow">விழா விவரங்கள்</p>
+        <h2 class="section-title">நாங்கள் உங்களை எதிர்பார்க்கிறோம்</h2>
+        <p class="section-copy">புதிய செய்யாறு ஷோரூமின் திறப்பு விழாவில் குடும்பத்துடன் கலந்து கொண்டு நகைத் தொகுப்புகளைப் பார்வையிடுங்கள்.</p>
+        <div class="details-grid">
+          <article class="detail-card">
+            <h3>தேதி & நேரம்</h3>
+            <p>ஜனவரி 11, 2027<br>திங்கட்கிழமை — காலை 6:30 மணி</p>
+            <a href="tel:+914182222384">04182 222 384</a>
+          </article>
+          <article class="detail-card" id="location">
+            <h3>ஷோரூம் முகவரி</h3>
+            <p>38, காந்தி சாலை<br>செய்யாறு 604407</p>
+            <a target="_blank" rel="noopener" href="https://www.google.com/maps/place/T+V+S+Jewellers/@12.659034,79.5408037,17z/data=!4m6!3m5!1s0x3a52d76daacd266f:0x31bc9b457b91e259!8m2!3d12.659034!4d79.5408037">Google Maps திறக்கவும் →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="serif">TVS Jewellers செய்யாறு</p>
+      <p>குடும்பத்துடன் வருகை தந்து சிறப்பிக்க அன்புடன் அழைக்கிறோம்.</p>
+    </div>
+  </footer>
+
+  <nav class="mobile-bar" aria-label="விரைவு இணைப்புகள்">
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/place/T+V+S+Jewellers/@12.659034,79.5408037,17z/data=!4m6!3m5!1s0x3a52d76daacd266f:0x31bc9b457b91e259!8m2!3d12.659034!4d79.5408037">வரைபடம்</a>
+    <a class="btn secondary" href="tel:+914182222384">அழைக்கவும்</a>
+  </nav>
+
+  <script>
+    const countdown = document.getElementById('countdown');
+    const opening = new Date('2027-01-11T06:30:00+05:30');
+
+    function updateCountdown() {
+      const minutes = Math.ceil((opening.getTime() - Date.now()) / 60000);
+      if (minutes <= 0) {
+        countdown.innerHTML = '<div style="grid-column:1/-1"><b>விழா நடைபெற்றது</b><span>ஷோரூமுக்கு வருகை தாருங்கள்</span></div>';
+        return;
+      }
+      const values = [
+        [Math.floor(minutes / 1440), 'நாள்'],
+        [Math.floor(minutes / 60) % 24, 'மணி'],
+        [minutes % 60, 'நிமிடம்']
+      ];
+      countdown.innerHTML = values.map(([value, label]) =>
+        `<div><b>${value}</b><span>${label}</span></div>`
+      ).join('');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 30000);
+  </script>
+</body>
+</html>
